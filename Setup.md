@@ -12,11 +12,11 @@ pip3 install scdl --upgrade
 
 #### Install from the github repo
 ```
-pip3 install git+https://github.com/flyingrub/scdl
+pip3 install git+https://github.com/Rooting21/scdl/scdl
 ```
 Update:
 ```
-pip3 install git+https://github.com/flyingrub/scdl --upgrade
+pip3 install git+https://github.com/Rooting21/scdl/scdl --upgrade
 ```
 
 
